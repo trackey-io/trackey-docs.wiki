@@ -1,6 +1,6 @@
 Once you have signed up and created your first survey it is time to integrate Trackey into you web app.
 
-Reach to the (integration page)[https://app.trackey.io/settings/script] page. There, you will find a code snippet for the most known web frameworks. Let's discuss each one in detail.
+Reach to the [integration page](https://app.trackey.io/settings/script) page. There, you will find a code snippet for the most known web frameworks. Let's discuss each one in detail.
 
 ## Javascript
 The most straightforward way of integrating Trackey is using vanilla javascript integration. Just paste it at the end of your body tag.
@@ -23,7 +23,7 @@ The most straightforward way of integrating Trackey is using vanilla javascript 
     });
 </script>
 ```
-All you need to do after pasting is to change userId and email with the user ones. You can also include more user properties, like property1. To know more about the identifyUser call (see)[https://github.com/trackey-io/trackey-docs/wiki/identifyUser]
+All you need to do after pasting is to change userId and email with the user ones. You can also include more user properties, like property1. To know more about the identifyUser call [see](https://github.com/trackey-io/trackey-docs/wiki/identifyUser)
 
 ## React
 If you are using an SSR framework you don't have access to an html file to paste the script of the previous section, in that case you need to head to you root file(_app.js in Next e.g.) and include
@@ -50,7 +50,7 @@ useEffect(() => {
   document.body.appendChild(s);
 }, []);
 ```
-As in the previosu case, all you need to do after pasting is to change userId and email with the user ones. You can also include more user properties, like property1. To know more about the identifyUser call (see)[https://github.com/trackey-io/trackey-docs/wiki/identifyUser]
+As in the previosu case, all you need to do after pasting is to change userId and email with the user ones. You can also include more user properties, like property1. To know more about the identifyUser call [see](/identifyUser)
 
 ## Other frameworks
 The rest of the frameworks works in a similar way. If you have a SPA framework and have access to an html use the Javascript snippet. And if you have a framework with SSR use the react snnipet (adpating the userEffect to the particular case).
