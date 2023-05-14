@@ -50,7 +50,7 @@ useEffect(() => {
   document.body.appendChild(s);
 }, []);
 ```
-As in the previosu case, all you need to do after pasting is to change userId and email with the user ones. You can also include more user properties, like property1. To know more about the identifyUser call [see](/identifyUser)
+As in the previosu case, all you need to do after pasting is to change userId and email with the user ones. You can also include more user properties, like property1. To know more about the identifyUser call [see](trackey-docs/wiki/identifyUser)
 
 ## Other frameworks
 The rest of the frameworks works in a similar way. If you have a SPA framework and have access to an html use the Javascript snippet. And if you have a framework with SSR use the react snnipet (adpating the userEffect to the particular case).
