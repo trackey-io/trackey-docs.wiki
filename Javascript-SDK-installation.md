@@ -1,4 +1,3 @@
-# Add Trackey to your website
 Once you have signed up and created your first survey it is time to integrate Trackey into you web app.
 
 Reach to the (integration page)[https://app.trackey.io/settings/script] page. There, you will find a code snippet for the most known web frameworks. Let's discuss each one in detail.
