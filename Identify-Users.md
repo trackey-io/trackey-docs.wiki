@@ -38,3 +38,5 @@ trackey_sdk.identifyUser({
 });
 ```
 The id of the company is a required field. Aditionally, you can include company properties as numberOfEmployees.
+
+To know more about Trackey properites, user or company ones, head to [properties](/properties)
