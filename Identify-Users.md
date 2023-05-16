@@ -22,21 +22,4 @@ trackey_sdk.identifyUser({
   gender: 'female'
 });
 ```
-
-## Companies
-In addition to the properties, you can also include properties referring to the company to which it belongs, as shown below
-```javascript
-trackey_sdk.identifyUser({
-  userId: '<user-id>',
-  email: '<user-email>',
-  flowsCreated: 12,
-  gender: 'female',
-  company: {
-    id: "<company-id>",
-    numberOfEmployes: 120
-  }
-});
-```
-The id of the company is a required field. Aditionally, you can include company properties as numberOfEmployees.
-
-To know more about Trackey properites, user or company ones, head to [properties](https://github.com/trackey-io/trackey-docs/wiki/properties)
+To know more about Trackey properites head to [properties](https://github.com/trackey-io/trackey-docs/wiki/properties)
