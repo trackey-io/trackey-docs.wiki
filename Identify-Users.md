@@ -13,6 +13,8 @@ The unique identity can be provided through the userId or the email fields. At l
 ## Properties
 You can also pass user properties that will be stored for later usage(in the segments or as liquid tags). The properties are listed in the object as with property1 and property2.
 ```javascript
+
+To know more about Trackey properties, customer or companies, head to [properties](/properties)
 trackey_sdk.identifyUser({
   userId: '<user-id>',
   email: '<user-email>',
