@@ -1,0 +1,1 @@
+The different types of properties
