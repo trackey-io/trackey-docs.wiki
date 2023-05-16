@@ -23,3 +23,6 @@ trackey_sdk.identifyUser({
 });
 ```
 To know more about Trackey properites head to [properties](https://github.com/trackey-io/trackey-docs/wiki/properties)
+
+##Survey Initialization
+After calling the identifyUser function, Trackey will automatically determine the most appropriate survey for the user and show it to the user.
