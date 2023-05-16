@@ -3,13 +3,36 @@ Identifying a user is a required step for using trackey. Thanks to the identific
 The identify call looks like this
 ```javascript
 trackey_sdk.identifyUser({
-  userId: '12345',
-  email: 'john_doe@gmail.com',
-  property1: 'value1',
-  property2: 'value2',
+  userId: '<user-id>',
+  email: '<user-email>',
 });
 ```
 
 The unique identity can be provided through the userId or the email fields. At least one of them must be provided, and ideally both. It is preferable to pass the userId, which won't change throughout the whole user lifecycle, unlike the email, that can change.
 
-You can also pass user properties that will be stored for later usage(in the segments or as liquid tags). The properties are listed in the object as the property 
+## Properties
+You can also pass user properties that will be stored for later usage(in the segments or as liquid tags). The properties are listed in the object as with property1 and property2.
+```javascript
+trackey_sdk.identifyUser({
+  userId: '<user-id>',
+  email: '<user-email>',
+  flowsCreated: 12,
+  gender: 'female'
+});
+```
+
+## Companies
+In addition to the properties, you can also include properties referring to the company to which it belongs, as shown below
+```javascript
+trackey_sdk.identifyUser({
+  userId: '<user-id>',
+  email: '<user-email>',
+  flowsCreated: 12,
+  gender: 'female',
+  company: {
+    id: "<company-id>",
+    numberOfEmployes: 120
+  }
+});
+```
+The id of the company is a required field. Aditionally, you can include company properties as numberOfEmployees.
