@@ -1,4 +1,4 @@
-Both the [users](../Identify-Users) and [companies](../Companies) have properties that can be passed through the [sdk](../Javascript-SDK-installation) functions, the API rest or the segment integration. The properties have always the same form
+Both the [users](https:/github.com/trackey-io/trackey-docs/wiki/Identify-Users) and [companies](https:/github.com/trackey-io/trackey-docs/wiki/Companies) have properties that can be passed through the [sdk](https:/github.com/trackey-io/trackey-docs/wiki/Javascript-SDK-installation) functions, the API rest or the segment integration. The properties have always the same form
 ```javascript
 {
   ...
