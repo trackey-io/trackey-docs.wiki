@@ -42,4 +42,4 @@ A string representing a date.
 }
 ```
 
-Trackey do not support object nor array value types at the moment. If you have a use case that requires it, contact us
+Trackey do not support object nor array value types at the moment. If you have a use case that requires it, [contact us](https://www.trackey.io/contact)
