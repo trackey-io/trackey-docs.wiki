@@ -24,3 +24,4 @@ sdk.onComplete(function(surveyId, responseData) {
   console.log(responseData);
 });
 ```
+The responseData includes an array with all the question responses
