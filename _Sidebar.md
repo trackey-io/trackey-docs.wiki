@@ -4,5 +4,6 @@
   * [Track user events](https://github.com/trackey-io/trackey-docs/wiki/Events)
   * [Group users by company](https://github.com/trackey-io/trackey-docs/wiki/Companies)
   * [SDK callbacks/lifecycle methods](https://github.com/trackey-io/trackey-docs/wiki/Lifecycle-methods)
+* [Api rest](htttps://github.com/trackey-io/trackey-docs/wiki/API-rest)
 * Other topics
   * [Properties in Trackey](https://github.com/trackey-io/trackey-docs/wiki/Properties)
