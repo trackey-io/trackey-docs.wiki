@@ -70,7 +70,9 @@ Or, if you want to save two steps, attach the company data directly to the user 
 ## Track events
 Tracking new user events through the API is almost identical as doing it through the [SDK](https://github.com/trackey-io/trackey-docs/wiki/Events).
 ### Sample payload
+```json
 {
     "userId": "USER-89142",
     "name": "did_something"
 }
+```
