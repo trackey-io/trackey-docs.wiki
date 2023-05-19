@@ -8,6 +8,7 @@ Welcome to the trackey technical documentation🙋‍♂️
 2. [Api Rest](https://github.com/trackey-io/trackey-docs/wiki/API-rest)
 3. Other topics
   * [Properties in Trackey](https://github.com/trackey-io/trackey-docs/wiki/Properties)
+  * [Segment Integration](https://github.com/trackey-io/trackey-docs/wiki/Segment-Integration)
 
 ## Support
 If you find any issue, or have any request, don't doubt to [contact us](https://trackey.io/contact)
