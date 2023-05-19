@@ -7,4 +7,4 @@
 * [Api rest](https://github.com/trackey-io/trackey-docs/wiki/API-rest)
 * Other topics
   * [Properties in Trackey](https://github.com/trackey-io/trackey-docs/wiki/Properties)
-  * [Segment integration](https://githb.com/tracky-io/trackey-docs/wiki/Segment-Integration)
+  * [Segment integration](https://github.com/tracky-io/trackey-docs/wiki/Segment-Integration)
